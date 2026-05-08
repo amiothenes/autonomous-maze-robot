@@ -7,12 +7,12 @@ A bumper-driven roaming robot that navigates obstacles using a 6-state finite st
 Includes preliminary failed runs and the final successful navigation:
 
 <a href="https://youtube.com/shorts/LvF5cUN0QiM">
-  <img src="https://img.youtube.com/vi/LvF5cUN0QiM/0.jpg" width="300" alt="Demo — preliminary failures and final run"/>
+  <img src="https://img.youtube.com/vi/LvF5cUN0QiM/0.jpg" width="400" alt="Demo — preliminary failures and final run"/>
 </a>
 
 ## Track
 
-<img src="https://i.imgur.com/WAtrsUu.jpeg" width="300" alt="Track diagram"/>
+<img src="https://i.imgur.com/WAtrsUu.jpeg" width="600" alt="Track diagram"/>
 
 ## How It Works
 
